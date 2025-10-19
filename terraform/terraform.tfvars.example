@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars and fill in your values
+
+resource_group_name = "rg-hello-world"
+location            = "eastus"
+project_name        = "helloworld"
+environment         = "dev"
+
+# Database credentials - CHANGE THESE!
+db_admin_username = "dbadmin"
+db_admin_password = "YourSecurePassword123!"
+
+# Container image (will be updated after first build)
+container_image = "hello-world-app:latest"
